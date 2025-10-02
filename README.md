@@ -13,7 +13,7 @@ ilyamalutin123@gmail.com
 ## EDUCATION
 ### BSc Computer Science & Software Engineering
 Bauman Moscow State Technical University (BMSTU)  
-09/2019 - 06/2023  
+09/2021 - 06/2025  
 Moscow, Russia  
 **Specialization: Information and Control Systems (ИУ/ИУС)**  
 Relevant coursework:
